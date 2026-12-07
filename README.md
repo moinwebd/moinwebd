@@ -1,16 +1,19 @@
-## Hi there 👋
+# MoinWeb
+WordPress & business websites, redesigns, technical and local SEO for small businesses in the USA, UK, Canada and Australia.
 
-<!--
-**moinwebd/moinwebd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Website: https://moinweb.info
+- Email: hello@moinweb.info
+- Location: Mymensingh, Bangladesh
+- Founded: 2026
 
-Here are some ideas to get you started:
+## Services
+- WordPress Website Development
+- Custom WordPress Plugin Development
+- Business Website Design
+- Landing Page Design
+- Website Redesign
+- Technical SEO and Local SEO
+- Website Maintenance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main offer
+Free Website & Local SEO Audit.
